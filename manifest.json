@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"QA Screenshot + AI - Assignment 2 Rebuilt","version":"4.0.0","description":"QA screenshot capture and validated Gemini AI feedback through a local Node.js server.","permissions":["activeTab","tabs"],"host_permissions":["http://127.0.0.1:8765/*"],"action":{"default_popup":"popup.html"}}
