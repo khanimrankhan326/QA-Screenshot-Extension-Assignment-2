@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-21T06:35:55.171Z",
+  "task_count": 5,
+  "results": [
+    {
+      "model": "gemini-3.5-flash-lite",
+      "tasks": 5,
+      "success": 5,
+      "valid_first_try": 5,
+      "retried": 0,
+      "average_latency_ms": 1082,
+      "total_cost_usd": 0.0011134,
+      "average_cost_usd": 0.00022268,
+      "errors": []
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "tasks": 5,
+      "success": 2,
+      "valid_first_try": 2,
+      "retried": 0,
+      "average_latency_ms": 87791,
+      "total_cost_usd": 0.0080025,
+      "average_cost_usd": 0.00400125,
+      "errors": [
+        "Gemini timed out after 60 seconds",
+        "Gemini HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+        "Gemini timed out after 60 seconds"
+      ]
+    }
+  ]
+}
