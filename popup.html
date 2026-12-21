@@ -3,17 +3,17 @@
 <style>
 *{box-sizing:border-box}body{font:13px/1.45 Arial,sans-serif;width:380px;max-width:100%;margin:0;padding:16px;background:#f5f8fc;color:#18293e}h1{font-size:19px;margin:0 0 4px}h2{font-size:15px;margin:18px 0 6px}small{color:#475569}label{display:block;font-weight:700;margin:10px 0 4px}input,textarea,select{width:100%;border:1px solid #a9bad0;border-radius:7px;padding:9px;font:inherit;background:#fff;color:#142334}textarea{min-height:85px;resize:vertical}button{display:block;width:100%;border:0;border-radius:7px;background:#0968c6;color:#fff;font-weight:700;padding:11px;margin-top:10px;cursor:pointer}button.secondary{background:#405876}button:disabled{opacity:.55;cursor:wait}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #ffba42;outline-offset:2px}.message{margin-top:10px;white-space:pre-wrap;overflow-wrap:anywhere}#status{color:#154c86}#error{color:#b42318;font-weight:600}pre{background:white;border:1px solid #c9d4e2;border-radius:7px;padding:12px;max-height:270px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:11px}th,td{border:1px solid #cbd5e1;padding:5px;text-align:left;overflow-wrap:anywhere}.badge{display:inline-block;padding:3px 7px;border-radius:9px;background:#e0f2fe;color:#075985;font-weight:700}
 </style></head><body>
-<h1>QA Screenshot + AI</h1><small>Assignment 2 · Updated Gemini models · Local server</small>
+<h1>QA Screenshot + AI</h1><small>Assignment 2 · Streaming + validated JSON · Local server</small>
 <label for="project">Project</label><input id="project" value="RoadMedian" maxlength="150">
 <label for="issue">Issue type</label><input id="issue" value="Geometry Error" maxlength="150">
 <label for="severity">Severity</label><select id="severity"><option>Low</option><option selected>Medium</option><option>High</option><option>Critical</option></select>
 <label for="caseid">Case ID</label><input id="caseid" placeholder="CASE-123" maxlength="150">
 <button id="capture" type="button">Capture Screenshot</button>
-<h2>AI QA feedback <span class="badge">3.5</span></h2>
+<h2>AI QA feedback <span class="badge">Gemini 3.5</span></h2>
 <label for="description">Issue description (avoid confidential data)</label><textarea id="description" maxlength="4000" placeholder="Barrier geometry extends beyond the task scope..."></textarea>
 <label for="model">Model</label><select id="model"><option value="gemini-3.5-flash-lite">Gemini 3.5 Flash-Lite</option><option value="gemini-3.5-flash">Gemini 3.5 Flash</option></select>
 <button id="analyze" type="button">Analyze with AI</button>
-<button class="secondary" id="compare" type="button">Compare both models (3 trials each)</button>
+<button class="secondary" id="compare" type="button">Compare both models (baseline task set)</button>
 <div id="status" class="message" role="status" aria-live="polite">Ready. Check that the local backend is running.</div>
 <div id="error" class="message" role="alert"></div>
 <pre id="result" aria-label="AI response">No analysis yet.</pre>
